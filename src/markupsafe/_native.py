@@ -6,7 +6,7 @@ _ESCAPE_TABLE = (
     (">", "&gt;"),
     ("<", "&lt;"),
     ("'", "&#39;"),
-    ('"', "&quot;"),
+    ('"', "&#34;"),
 )
 
 #: Alternative table using HTML named entities for quote characters,
